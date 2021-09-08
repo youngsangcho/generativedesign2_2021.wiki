@@ -1,4 +1,4 @@
-(수업을 위한) 본 Github repository 사용법
+
 
 
 ![](https://github.com/youngsangcho/generativedesign2_2021/blob/main/etc/wiki1.png)
